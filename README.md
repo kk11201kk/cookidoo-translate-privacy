@@ -1,0 +1,1 @@
+# cookidoo-translate-privacy
